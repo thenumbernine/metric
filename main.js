@@ -2,11 +2,11 @@ import {Canvas, Option} from '/js/dom.js';
 import {vec2, vec3, quat} from '/js/gl-matrix-3.4.1/index.js';
 import {getIDs, removeFromParent, show, hide, arrayClone, loadPackageAndDeps} from '/js/util.js';
 import {newLua} from '/js/lua-interop.js';
-import {GLUtil, quatZAxis} from '/js/gl-util.js';
+import {GLUtil, quatZAxis} from '/js/gl/gl.js';
 import {Mouse3D} from '/js/mouse3d.js';
-import {makeGradient} from '/js/gl-util-Gradient.js';
-import {makeUnitQuad} from '/js/gl-util-UnitQuad.js';
-import {makeFloatTexture2D} from '/js/gl-util-FloatTexture2D.js';
+import {makeGradient} from '/js/gl/Gradient.js';
+import {makeUnitQuad} from '/js/gl/UnitQuad.js';
+import {makeFloatTexture2D} from '/js/gl/FloatTexture2D.js';
 
 
 
